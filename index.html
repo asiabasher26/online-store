@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر أناقة للعطور</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شريط المتجر العلوي -->
+  <header class="navbar">
+    <div class="logo">متجر أناقة</div>
+    <div class="cart-box">
+      🛒 السلة (<span id="cartCount">0</span>) | الإجمالي: <span id="cartTotal">0</span> ج.م
+    </div>
+  </header>
+
+  <!-- بانر ترحيبي -->
+  <section class="banner">
+    <h1>تشكيلة العطور الفاخرة 2026</h1>
+    <p>اختر عطرك المفضل واطلبه الآن ليصلك حتى باب المنزل</p>
+  </section>
+
+  <!-- قائمة المنتجات -->
+  <section class="products">
+    <div class="product-card">
+      <div class="product-img">🌸</div>
+      <h3>عطر الياسمين الملكي</h3>
+      <p class="price">450 ج.م</p>
+      <button class="add-btn" onclick="addToCart('عطر الياسمين الملكي', 450)">أضف إلى السلة</button>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">🌲</div>
+      <h3>عطر العود الشرقي</h3>
+      <p class="price">600 ج.م</p>
+      <button class="add-btn" onclick="addToCart('عطر العود الشرقي', 600)">أضف إلى السلة</button>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">🍋</div>
+      <h3>عطر الانتعاش الصيفي</h3>
+      <p class="price">350 ج.م</p>
+      <button class="add-btn" onclick="addToCart('عطر الانتعاش الصيفي', 350)">أضف إلى السلة</button>
+    </div>
+  </section>
+
+  <!-- زر إتمام الطلب -->
+  <section class="checkout">
+    <button class="order-btn" onclick="checkout()">إتمام الطلب عبر واتساب</button>
+    <button class="clear-btn" onclick="clearCart()">إفراغ السلة</button>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

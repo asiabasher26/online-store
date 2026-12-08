@@ -1,0 +1,131 @@
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  background-color: #faf8f5;
+  color: #292524;
+  line-height: 1.6;
+}
+
+/* شريط المتجر العلوي */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #1c1917;
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fbbf24;
+}
+
+.cart-box {
+  background-color: #292524;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  border: 1px solid #fbbf24;
+}
+
+/* بانر ترحيبي */
+.banner {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #292524, #44403c);
+  color: #ffffff;
+}
+
+.banner h1 {
+  font-size: 1.7rem;
+  color: #fbbf24;
+  margin-bottom: 10px;
+}
+
+/* قائمة المنتجات */
+.products {
+  padding: 40px 5%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  border: 1px solid #e7e5e4;
+}
+
+.product-img {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #d97706;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.add-btn {
+  background-color: #1c1917;
+  color: #fbbf24;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* أزرار إتمام الطلب */
+.checkout {
+  text-align: center;
+  padding: 20px 5% 50px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.order-btn {
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.clear-btn {
+  background-color: #dc2626;
+  color: #ffffff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
